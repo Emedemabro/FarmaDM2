@@ -1,3 +1,21 @@
+FarmaDM2 6.74.1 — CANDIDATA DE REVISIÓN EDUCATIVA · 01-12-2026
+Base: FarmaDM2 v6.73. NO sustituye ni sobrescribe la versión del autor.
+Nueva guía de técnica general de inyección de insulina, accesible dentro de Insulinas
+ y desde las 11 fichas de preparaciones. Cuatro temas: lápiz, vial/jeringa, zonas
+y rotación, preguntas frecuentes. Dibujos vectoriales originales. Sin cambios
+en medicamentos.json, marcas_isp.json ni módulos educativos previos.
+La guía NO establece una técnica universal para todas las presentaciones,
+NO ajusta dosis y NO reemplaza la demostración práctica individualizada.
+Pruebas controladas 47/47 (navegador con recursos cargados en memoria).
+Pendiente: instalar/publicar en HTTPS y comprobar actualización y uso offline real.
+Ver documentacion/Cambios_v6.74_tecnica_insulina.md y documentacion/Cambios_v6.74.1_angulo_90.md.
+
+--- HISTORIAL PREVIO CONSERVADO ---
+FarmaDM2 6.73 — CANDIDATA DE CONSOLIDACIÓN · 01-12-2026
+Base 6.72.2, copiada sin sobrescribir. Ver documentacion/Cambios_v6.73_consolidacion.md y documentacion/Fuentes_sin_URL_v6.73.csv.
+NO validada clínicamente en forma integral.
+
+--- HISTORIAL CONSERVADO ---
 FarmaDM2 6.72.2 — CANDIDATA 27-11-2026.
 Base: copia 6.72.1 del autor. Se corrigieron los campos visibles de cuatro estudios
 ya existentes en la ficha de tirzepatida y se completaron consejos complementarios
