@@ -1,3 +1,38 @@
+FarmaDM2 6.72.2 — CANDIDATA 27-11-2026.
+Base: copia 6.72.1 del autor. Se corrigieron los campos visibles de cuatro estudios
+ya existentes en la ficha de tirzepatida y se completaron consejos complementarios
+en tres fichas: tirzepatida, insulina humana NPH e insulina humana regular.
+No se reemplazaron alertas, pautas ni otras fichas. Se añadió referencia educativa
+NLM MedlinePlus a las dos fichas de insulinas humanas. Se actualizó la versión
+visual y clave de caché (requerirá prueba de actualización offline real).
+Este ZIP es candidato local: sin publicación GitHub y sin validación clínica externa.
+Registro: documentacion/Ajustes_6.72.2_estudios_consejos.md.
+
+--- HISTORIAL PREVIO ---
+FarmaDM2 6.72.1 — CANDIDATA, 27-11-2026.
+Base: copia sin sobrescribir del ZIP FarmaDM2 6.72 candidato con nota ISP NOIANA.
+AJUSTES DE PRESENTACIÓN (no cambian los datos clínicos):
+• Actualización → Chile: documentos automáticamente ordenados por fecha descendente DD-MM-AAAA.
+• Dispensación rápida: retirado el bloque final «Identificación comercial (pendiente)» de todas las fichas.
+• Se conservan campos de marcas en medicamentos.json, marcas_isp.json, la búsqueda comercial complementaria,
+  las fuentes y alertas por medicamento, incluidas las cinco incorporadas por la nota NOIANA.
+• Caché SW cambiado para distribuir los archivos JS actualizados y etiqueta de interfaz 6.72.1.
+No publicada en GitHub. La revisión clínica profesional integral continúa pendiente.
+Detalle: documentacion/Ajustes_6.72.1_orden_fichas.md.
+
+--- HISTORIAL ANTERIOR CONSERVADO ---
+FarmaDM2 6.72 — CANDIDATA DE REVISIÓN DOCUMENTAL, 26-11-2026.
+Base: copia intacta de FarmaDM2 6.71 (09-11-2026).
+Motivo: nota informativa ISP del 17-11-2026 sobre NOIANA y medicamentos basados en GLP-1.
+Se incorporó una cuarta noticia en Actualización → Chile y una advertencia en 5 fichas
+(Ozempic, Rybelsus, Victoza, Trulicity, tirzepatida), con enlace directo al documento oficial.
+Se distinguió la evidencia concentrada en semaglutida de las recomendaciones amplias del ISP.
+Se actualizó el identificador de caché, el contador de noticias y la versión visual.
+Se conservaron las 28 fichas, las alertas previas y los restantes módulos.
+NO publicada en GitHub. NO validada clínicamente. Pruebas reales y pendientes:
+consultar documentacion/Registro_transferencia_ISP_NOIANA_6.72.md.
+
+--- HISTORIAL ANTERIOR CONSERVADO ---
 FarmaDM2 6.71 — revisión de seguridad con enfoque de mesón, 09-11-2026.
 Base: FarmaDM2 6.7 (42 archivos), sin cambio de arquitectura o funciones.
 10 fichas: señales de alarma abdominal y orientación a urgencias expresadas en lenguaje condicional.
